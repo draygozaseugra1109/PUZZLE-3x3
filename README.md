@@ -41,7 +41,7 @@ Juego del 8-puzzle hecho en **C++** con gráficos en **SFML**. Tiene un modo don
 **Linux / macOS / MinGW:**
 
 ```bash
-g++ PUZZLE 3x3.cpp -o Proyectazo -lsfml-graphics -lsfml-window -lsfml-system
+g++ "PUZZLE 3x3.cpp" -o Proyectazo -lsfml-graphics -lsfml-window -lsfml-system
 ```
 
 **Visual Studio / Code::Blocks:** crea un proyecto, agrega `PUZZLE 3x3.cpp`, enlaza las librerías de SFML (`sfml-graphics`, `sfml-window`, `sfml-system`) y configura las rutas de include y lib de SFML.
@@ -62,7 +62,7 @@ El archivo `puntajes.txt` se crea solo la primera vez que alguien termina una pa
 - **Dos modos de juego:**
   - **Jugar yo:** el usuario mueve las fichas con el mouse.
   - **Modo inteligente:** el programa resuelve el puzzle y el usuario lo ve paso a paso.
-- **Dos niveles** que cambian según el modo (ver `Alcance_Y_Reglas.md`).
+- **Dos niveles** que cambian según el modo (ver `Juego_Y_Reglas.md`).
 - **Sugerencia de movimiento** calculada con A\*, que resalta la ficha en naranja (suma 3 movimientos).
 - **Botones de meta** en el nivel 2: ver la meta y generar una nueva.
 - **Validación de soluciones:** toda meta generada aleatoriamente es alcanzable (se comprueba la paridad de inversiones).
@@ -126,3 +126,6 @@ Cada tablero se convierte en un número único (base 9) para usarlo como llave e
 - Solo un jugador por partida, sin guardado de partida en curso.
 - Los alias no pueden llevar espacios y tienen un máximo de 12 caracteres.
 - Los puntajes del modo inteligente no se guardan.
+- El usuario no puede generar sus propios juegos
+- no hay diferencia entre puntuajes dependiendo del nivel
+- Nada garantiza que no se genere un Puzzle imposible por lo que puede tardar mucho en generarse
